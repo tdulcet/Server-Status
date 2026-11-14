@@ -82,6 +82,7 @@ function notification(title, message) {
  */
 function outputduration(sec) {
 	// console.log(now);
+	// sec = Math.round(sec);
 	const days = Math.trunc(sec / 86400);
 	const hours = Math.trunc(sec % 86400 / 3600);
 	const minutes = Math.trunc(sec % 3600 / 60);
@@ -138,6 +139,7 @@ function timerTick(time) {
  * @returns {string}
  */
 function outputmsduration(msec) {
+	msec = Math.round(msec);
 	const seconds = Math.trunc(msec / 1000);
 	const milliseconds = msec % 1000;
 	return durationFormat.format({ seconds, milliseconds }) || numberFormat5.format(milliseconds);
